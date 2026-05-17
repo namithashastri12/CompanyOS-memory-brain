@@ -1,0 +1,20 @@
+{
+  "name": "companyos-memory-brain",
+  "version": "1.0.0",
+  "description": "Hackathon demo: ChatGPT for company memory with persistent recall and runtime intelligence.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check src/app.js && node --check src/brain.js && node --check src/memoryStore.js && node --check src/runtimeRouter.js"
+  },
+  "keywords": [
+    "hindsight",
+    "cascadeflow",
+    "ai-agent",
+    "company-memory",
+    "knowledge-management",
+    "hackathon"
+  ],
+  "license": "MIT"
+}

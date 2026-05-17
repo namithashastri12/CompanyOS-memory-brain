@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CompanyOS Memory Brain</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Hindsight + cascadeflow hackathon project</p>
+          <h1>CompanyOS Memory Brain</h1>
+          <p class="sub">
+            The AI brain that remembers why your company made decisions, how incidents were fixed,
+            what clients prefer, and what disappears when people leave.
+          </p>
+        </div>
+        <div class="scoreboard" aria-label="Memory and runtime metrics">
+          <div><strong id="memoryCount">0</strong><span>memories</span></div>
+          <div><strong id="cost">₹0.00</strong><span>run cost</span></div>
+          <div><strong id="risk">low</strong><span>risk route</span></div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <article class="panel capture">
+          <div class="panel-head">
+            <span>1. Capture company knowledge</span>
+            <button id="seedDemo">Load demo company</button>
+          </div>
+          <label for="memoryType">Memory type</label>
+          <select id="memoryType">
+            <option value="decision">Decision</option>
+            <option value="meeting">Meeting</option>
+            <option value="engineering_fix">Engineering fix</option>
+            <option value="client_history">Client history</option>
+            <option value="workflow">Workflow</option>
+          </select>
+          <label for="memoryInput">Paste meeting notes, decisions, fixes, or client context</label>
+          <textarea id="memoryInput" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="captureMemory" class="primary">Capture Memory</button>
+            <button id="clearMemory">Reset Brain</button>
+          </div>
+        </article>
+
+        <article class="panel ask">
+          <div class="panel-head">
+            <span>2. Ask the company brain</span>
+            <button id="surpriseQuestion">Demo question</button>
+          </div>
+          <label for="questionInput">Ask something a new employee would not know</label>
+          <textarea id="questionInput" spellcheck="false"></textarea>
+          <button id="askBrain" class="primary wide">Ask Brain</button>
+        </article>
+      </section>
+
+      <section class="output-grid">
+        <article class="panel answer">
+          <div class="panel-head">
+            <span>Answer</span>
+            <strong id="answerMode">waiting</strong>
+          </div>
+          <div id="answer" class="answer-body">
+            Paste company knowledge, capture it, then ask a question. The answer will cite remembered company context instead of guessing.
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <span>Hindsight memory recall</span>
+            <strong id="recallCount">0 hits</strong>
+          </div>
+          <div id="memoryList" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <span>cascadeflow audit trail</span>
+            <strong id="saved">0% saved</strong>
+          </div>
+          <div id="routeList" class="stack"></div>
+        </article>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="panel-head">
+          <span>History saved in this browser</span>
+          <strong id="historyCount">0 events</strong>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
