@@ -1,6 +1,6 @@
 # CompanyOS Memory Brain
 
-CompanyOS Memory Brain is a hackathon project for the Hindsight + cascadeflow challenge.
+CompanyOS Memory Brain is a project for the Hindsight + cascadeflow challenge.
 
 It solves a painful company problem:
 
@@ -8,14 +8,9 @@ It solves a painful company problem:
 
 CompanyOS is an AI memory layer for companies. Employees capture meetings, decisions, engineering fixes, client history, and workflows. Later, anyone can ask natural questions and get answers grounded in remembered company context.
 
-## What makes it fit the hackathon
-
 ### Hindsight memory is central
-
 The product is memory.
-
 The app demonstrates:
-
 - retain: capture company knowledge
 - recall: retrieve relevant memories when a question is asked
 - reflect: store answer patterns so onboarding answers improve over time
@@ -102,25 +97,6 @@ Map the app behavior:
 - Ask Brain -> Hindsight recall before generation
 - After answer -> Hindsight reflect
 
-## How to wire real cascadeflow
 
-Move answer generation to the server and wrap the model calls with cascadeflow.
 
-Use cascadeflow for:
 
-- cheap model first
-- approved private model for sensitive questions
-- escalation only when no memory is found
-- per-run budget enforcement
-- audit logs for every routing decision
-
-The current UI already renders the audit shape judges need to see.
-
-## Submission checklist
-
-- GitHub repository with clean code: this repo
-- Live demo: deploy this static app
-- Demo video: use `docs/demo-script.md`
-- Article: use `docs/article.md`
-- Social post: use `docs/social-post.md`
-- Explanation of Hindsight/cascadeflow: included in this README and visible in the app
